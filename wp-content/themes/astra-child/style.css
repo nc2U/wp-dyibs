@@ -1,0 +1,83 @@
+/**
+Theme Name: Astra Child
+Author: Brainstorm Force
+Author URI: http://wpastra.com/about/
+Description: Astra is the fastest, fully customizable & beautiful theme suitable for blogs, personal portfolios and business websites. It is very lightweight (less than 50KB on frontend) and offers unparalleled speed. Built with SEO in mind, Astra comes with schema.org code integrated so search engines will love your site. Astra offers plenty of sidebar options and widget areas giving you a full control for customizations. Furthermore, we have included special features and templates so feel free to choose any of your favorite page builder plugin to create pages flexibly. Some of the other features: # WooCommerce Ready # Responsive # Compatible with major plugins # Translation Ready # Extendible with premium addons # Regularly updated # Designed, Developed, Maintained & Supported by Brainstorm Force. Looking for a perfect base theme? Look no further. Astra is fast, fully customizable and beautiful theme!
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: astra-child
+Template: astra
+*/
+
+/* 404 Page Custom Styles */
+.error404 .VPContent {
+    flex-grow: 1;
+    flex-shrink: 0;
+    width: 100%;
+}
+
+.error404 .NotFound {
+    padding: 64px 24px 96px;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .error404 .NotFound {
+        padding: 96px 32px 168px;
+    }
+}
+
+.error404 .code {
+    line-height: 64px;
+    font-size: 64px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.error404 .title {
+    padding-top: 12px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.error404 .divider {
+    width: 60px;
+    height: 1px;
+    background: #ddd;
+    margin: 24px auto;
+}
+
+.error404 .quote {
+    margin: 0 auto;
+    max-width: 256px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+}
+
+.error404 .action {
+    padding-top: 20px;
+}
+
+.error404 .link {
+    display: inline-block;
+    border: 1px solid #0073aa;
+    border-radius: 16px;
+    padding: 6px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0073aa;
+    text-decoration: none;
+    transition: all .25s;
+}
+
+.error404 .link:hover {
+    background-color: #0073aa;
+    color: #ffffff;
+    border-color: #0073aa;
+}
+
