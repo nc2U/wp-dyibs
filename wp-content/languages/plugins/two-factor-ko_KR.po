@@ -1,0 +1,307 @@
+# Translation of Plugins - Two Factor - Stable (latest release) in Korean
+# This file is distributed under the same license as the Plugins - Two Factor - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-06-08 15:03:43+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ko_KR\n"
+"Project-Id-Version: Plugins - Two Factor - Stable (latest release)\n"
+
+#: class-two-factor-core.php:2118
+msgid "No providers are available for your account."
+msgstr "귀하의 계정에 사용할 수 있는 제공자가 없습니다."
+
+#: providers/class-two-factor-totp.php:159
+msgid "Use your authenticator app for time-based one-time passwords (TOTP)"
+msgstr "시간 기반 일회용 비밀번호(TOTP)를 위해 인증기 앱을 사용하세요."
+
+#: class-two-factor-core.php:2300
+msgid "Select the primary method to use for two-factor authentication when signing into this site."
+msgstr "이 사이트에 로그인할 때 사용할 기본 이중 인증 방법을 선택하세요."
+
+#: class-two-factor-core.php:2293
+msgid "Default"
+msgstr "기본"
+
+#: class-two-factor-core.php:2290
+msgid "Primary Method"
+msgstr "주요 방법"
+
+#. translators: %s: authentication method name.
+#: class-two-factor-core.php:2263
+msgid "Enable %s"
+msgstr "%s 활성화"
+
+#: providers/class-two-factor-totp.php:211
+msgid "Unable to disable TOTP provider for this user."
+msgstr "이 사용자의 TOTP 공급자를 비활성화할 수 없습니다."
+
+#: class-two-factor-core.php:2131
+msgid "To prevent being locked out of your account, consider enabling a backup method like Recovery Codes in case you lose access to your primary authentication method."
+msgstr "계정에서 잠금되지 않도록, 기본 인증 방법에 대한 접근을 잃을 경우를 대비해 복구 코드와 같은 백업 방법을 활성화하는 것을 고려하세요."
+
+#: providers/class-two-factor-totp.php:357
+#: providers/class-two-factor-totp.php:432
+msgid "Authenticator App QR Code"
+msgstr "인증기 앱 QR 코드"
+
+#. Author of the plugin
+#: two-factor.php
+msgid "WordPress.org Contributors"
+msgstr "WordPress.org 기여자"
+
+#: providers/class-two-factor-totp.php:443
+msgid "Reset authenticator app"
+msgstr "인증기 앱 재설정"
+
+#: providers/class-two-factor-totp.php:439
+msgid "An authenticator app is currently configured. You will need to re-scan the QR code on all devices if reset."
+msgstr "현재 인증기 앱이 설정되어 있습니다. 초기화할 경우 모든 기기에서 QR 코드를 다시 스캔해야 합니다."
+
+#: providers/class-two-factor-totp.php:150
+msgctxt "Provider Label"
+msgid "Authenticator App"
+msgstr "인증기 앱"
+
+#. translators: the two factor provider name
+#: providers/class-two-factor-provider.php:61
+msgid "Use %s"
+msgstr "%s 사용"
+
+#: providers/class-two-factor-email.php:65
+msgid "Send a code to your email"
+msgstr "이메일로 코드를 보내세요"
+
+#: providers/class-two-factor-backup-codes.php:393
+msgid "Recovery Code:"
+msgstr "복구 코드:"
+
+#: providers/class-two-factor-backup-codes.php:381
+msgid "Enter a recovery code."
+msgstr "복구 코드를 입력하세요."
+
+#: providers/class-two-factor-backup-codes.php:330
+msgid "Unable to enable recovery codes for this user."
+msgstr "이 사용자의 복구 코드를 활성화할 수 없습니다."
+
+#. translators: %s: the site's domain
+#: providers/class-two-factor-backup-codes.php:310
+msgid "Two-Factor Recovery Codes for %s"
+msgstr "%s의 이중 인증 복구 코드"
+
+#: providers/class-two-factor-backup-codes.php:206
+msgid "Generate new recovery codes"
+msgstr "새 복구 코드 생성"
+
+#. translators: %s: count
+#: providers/class-two-factor-backup-codes.php:198
+#: providers/class-two-factor-backup-codes.php:326
+msgid "%s unused code remaining, each recovery code can only be used once."
+msgid_plural "%s unused codes remaining, each recovery code can only be used once."
+msgstr[0] "%s개의 사용되지 않은 코드가 남아 있으며, 각 복구 코드는 한 번만 사용할 수 있습니다."
+
+#: providers/class-two-factor-backup-codes.php:153
+msgid "Use a recovery code"
+msgstr "복구 코드를 사용하세요"
+
+#: providers/class-two-factor-backup-codes.php:144
+msgctxt "Provider Label"
+msgid "Recovery Codes"
+msgstr "복구 코드"
+
+#: class-two-factor-core.php:2104
+msgid "Revalidate now"
+msgstr "지금 재검증하기"
+
+#: class-two-factor-core.php:2103
+msgid "To update your Two-Factor options, you must first revalidate your session."
+msgstr "Two-Factor 옵션을 업데이트하려면 먼저 세션을 다시 유효화해야 합니다."
+
+#: class-two-factor-core.php:1783
+msgid "You have revalidated successfully."
+msgstr "재검증이 성공적으로 완료되었습니다."
+
+#: class-two-factor-core.php:1541
+msgid "Two Factor Revalidation required."
+msgstr "2단계 재인증 필수."
+
+#: class-two-factor-core.php:1188
+msgid "Having Problems?"
+msgstr "문제가 있으신가요?"
+
+#. translators: Example auth code.
+#: providers/class-two-factor-totp.php:404
+msgid "eg. %s"
+msgstr "예: %s"
+
+#: providers/class-two-factor-totp.php:254
+msgid "Unable to enable TOTP provider for this user."
+msgstr "이 사용자의 TOTP 공급자를 활성화할 수 없습니다."
+
+#: class-two-factor-core.php:2032
+msgid "Password Reset"
+msgstr "비밀번호 재설정"
+
+#: class-two-factor-core.php:2028
+msgid "If you are the owner of this account, please check your email for instructions on regaining access."
+msgstr "이 계정의 소유자라면, 접근 권한을 되찾는 방법에 대한 지침을 이메일에서 확인해 주시기 바랍니다."
+
+#: class-two-factor-core.php:2027
+msgid "There have been too many failed two-factor authentication attempts, which often indicates that the password has been compromised. The password has been reset in order to protect the account."
+msgstr "두 가지 인증 시도가 너무 많이 실패했습니다. 이는 종종 비밀번호가 유출되었음을 나타냅니다. 계정을 보호하기 위해 비밀번호가 재설정되었습니다."
+
+#. translators: %s: human-readable time delay until another attempt can be
+#. made.
+#: class-two-factor-core.php:1839
+msgid "ERROR: Too many invalid verification codes, you can try again in %s. This limit protects your account against automated attacks."
+msgstr "오류: 유효하지 않은 인증 코드가 너무 많습니다. %s 후에 다시 시도할 수 있습니다. 이 제한은 자동 공격으로부터 귀하의 계정을 보호합니다."
+
+#. translators: %s: URL to create a new password.
+#: class-two-factor-core.php:1062
+msgid "Your password was reset because of too many failed Two Factor attempts. You will need to <a href=\"%s\">create a new password</a> to regain access. Please check your email for more information."
+msgstr "너무 많은 실패한 이중 인증 시도로 인해 비밀번호가 재설정되었습니다. 접근 권한을 되찾으려면 <a href=\"%s\">새 비밀번호를 생성</a>해야 합니다. 더 많은 정보는 이메일을 확인해 주세요."
+
+#: providers/class-two-factor-totp.php:784
+msgid "Enter the code generated by your authenticator app."
+msgstr "인증기 앱에서 생성된 코드를 입력하세요."
+
+#: providers/class-two-factor-totp.php:242
+msgid "Invalid Two Factor Authentication secret key."
+msgstr "잘못된 2단계 인증 비밀 키입니다."
+
+#: providers/class-two-factor-totp.php:246
+msgid "Invalid Two Factor Authentication code."
+msgstr "잘못된 2단계 인증 코드입니다."
+
+#: providers/class-two-factor-totp.php:250
+msgid "Unable to save Two Factor Authentication code. Please re-scan the QR code and enter the code provided by your application."
+msgstr "2단계 인증 코드를 저장할 수 없습니다. QR 코드를 다시 스캔하고 애플리케이션에서 제공하는 코드를 입력해 주세요."
+
+#: providers/class-two-factor-totp.php:401
+#: providers/class-two-factor-totp.php:791
+msgid "Authentication Code:"
+msgstr "인증 코드:"
+
+#. translators: %s: email address
+#: providers/class-two-factor-email.php:443
+msgid "Authentication codes will be sent to %s."
+msgstr "인증 코드는 %s로 전송됩니다."
+
+#: providers/class-two-factor-email.php:375
+msgid "Resend Code"
+msgstr "코드 재전송"
+
+#: providers/class-two-factor-email.php:360
+msgid "A verification code has been sent to the email address associated with your account."
+msgstr "귀하의 계정에 연결된 이메일 주소로 인증 코드가 전송되었습니다."
+
+#: providers/class-two-factor-email.php:56
+msgctxt "Provider Label"
+msgid "Email"
+msgstr "이메일"
+
+#: providers/class-two-factor-dummy.php:60
+msgid "Yup."
+msgstr "응."
+
+#: providers/class-two-factor-dummy.php:50
+msgid "Are you really you?"
+msgstr "정말 당신이 맞나요?"
+
+#: providers/class-two-factor-dummy.php:33
+msgctxt "Provider Label"
+msgid "Dummy Method"
+msgstr "더미 메서드"
+
+#: providers/class-two-factor-email.php:366
+msgid "Verification Code:"
+msgstr "인증 코드:"
+
+#: providers/class-two-factor-backup-codes.php:219
+msgid "Download Codes"
+msgstr "다운로드 코드"
+
+#: providers/class-two-factor-backup-codes.php:216
+msgid "Write these down! Once you navigate away from this page, you will not be able to view these codes again."
+msgstr "이것들을 적어두세요! 이 페이지를 떠나면 이 코드를 다시 볼 수 없습니다."
+
+#. translators: %s: URL for code regeneration
+#: providers/class-two-factor-backup-codes.php:126
+msgid "Two-Factor: You are out of recovery codes and need to <a href=\"%s\">regenerate!</a>"
+msgstr "2단계 인증: 복구 코드가 모두 소진되었습니다. <a href=\"%s\">재생성</a>해야 합니다!"
+
+#: includes/function.login-header.php:133
+msgid "Powered by WordPress"
+msgstr "워드프레스로 구동됨"
+
+#: includes/function.login-header.php:130
+msgid "Usage of the title attribute on the login logo is not recommended for accessibility reasons. Use the link text instead."
+msgstr "접근성 이유로 로그인 로고에 제목 속성을 사용하는 것은 권장되지 않습니다. 대신 링크 텍스트를 사용하세요."
+
+#: includes/function.login-header.php:104
+msgid "https://wordpress.org/"
+msgstr "https://wordpress.org/"
+
+#. translators: %s: Login screen title.
+#: includes/function.login-header.php:57
+msgid "Recovery Mode &#8212; %s"
+msgstr "복구 모드 &#8212; %s"
+
+#. translators: Login screen title. 1: Login screen name, 2: Network or site
+#. name.
+#: includes/function.login-header.php:53
+msgid "%1$s &lsaquo; %2$s &#8212; WordPress"
+msgstr "%1$s &lsaquo; %2$s &#8212; 워드프레스"
+
+#. translators: %s: Site title.
+#: includes/function.login-footer.php:29
+msgctxt "site"
+msgid "&larr; Go to %s"
+msgstr "&larr; %s로 가기"
+
+#: class-two-factor-core.php:2148 class-two-factor-core.php:2153
+msgid "Two-Factor Options"
+msgstr "이중 인증 옵션"
+
+#: class-two-factor-core.php:2066
+msgid "Disabled"
+msgstr "비활성화됨"
+
+#: class-two-factor-core.php:2045 two-factor.php:92
+msgid "Two-Factor"
+msgstr "이중 인증"
+
+#: class-two-factor-core.php:1676
+msgid "You have logged in successfully."
+msgstr "로그인에 성공했습니다."
+
+#: class-two-factor-core.php:1862
+msgid "ERROR: Invalid verification code."
+msgstr "오류: 유효하지 않은 인증 코드입니다."
+
+#: class-two-factor-core.php:984 class-two-factor-core.php:1615
+msgid "Failed to create a login nonce."
+msgstr "로그인 논스를 생성하지 못했습니다."
+
+#: class-two-factor-core.php:915
+msgid "Error: API login for user disabled."
+msgstr "오류: 사용자 로그인 비활성화."
+
+#. Author URI of the plugin
+#: two-factor.php
+msgid "https://github.com/wordpress/two-factor/graphs/contributors"
+msgstr "https://github.com/wordpress/two-factor/graphs/contributors"
+
+#. Plugin URI of the plugin
+#: two-factor.php
+msgid "https://wordpress.org/plugins/two-factor/"
+msgstr "https://wordpress.org/plugins/two-factor/"
+
+#. Plugin Name of the plugin
+#: two-factor.php
+msgid "Two Factor"
+msgstr "이중 인증"

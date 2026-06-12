@@ -1,0 +1,45 @@
+# IDEs and Editors
+.vscode/
+.idea/
+
+# WordPress Core
+wp-config.php
+.htaccess
+
+# Content/Uploads
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+
+# Caching plugins
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+
+# Logs and databases
+*.log
+wp-content/debug.log
+*.sql
+*.zip
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Naver Search Advisor verification
+naver*.html
+
+# Hosting provider default files
+hosting_index.html
+
+# Plugin logs
+wp-content/nfwlog/
+wp-content/debug.log
+
+# Generic PHP error logs
+error_log
+
+
+# naver
+naver*.html
